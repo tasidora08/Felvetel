@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Felvesz</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Felvétel</legend>
+            <input type="radio" name="tipus" id="tipus">
+            <label for="tipus_text">text</label> 
+            <input type="checkbox" name="border" id="border" checked style="margin-left: 50px;">
+            <label for="border">border</label><br>
+
+
+            <input type="radio" name="tipus" id="tipus" checked >
+            <label for="tipus_checkbox">checkbox</label>
+            <label for="text:" class="cimke">text</label>
+            <input type="text" name="text" id="text"><br>
+
+            
+            <input type="radio" name="tipus" id="tipus">
+            <label for="tipus_range">range</label>
+            <label for="min" class="cimke">min:</label>
+            <input type="number" name="min" id="min">
+            <label for="max" class="cimke">max:</label>
+            <input type="number" name="max" id="max">
+            <label for="value" class="cimke">value:</label>
+            <input type="number" name="value" id="value"><br>
+
+
+            <input type="button" value="Felvesz" onclick="hozzaad()">
+        </fieldset>
+        <fieldset>
+            <legend>Lista</legend>
+            <div id="lista">
+
+            </div>
+        </fieldset>
+    </form>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+fieldset{
+    width: 75%;
+}
+input[type="text"], input[type="number"] {
+    width: 50px;
+    margin: 10px;
+}
+.cimke{
+    margin-left: 50px;
+}
+div {
+    border: 1px solid black;
+    width: 250px;
+    height: 400px;
+}
